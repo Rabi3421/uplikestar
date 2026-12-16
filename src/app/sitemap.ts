@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { siteUrl } from '@/app/seo';
 import { servicePages } from '@/app/services/servicePages';
+import { productPath, products } from '@/app/products/products';
 import { staticPages } from '@/app/staticPages';
 
 const TODAY = new Date('2026-12-16');
@@ -31,12 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
-    {
-      url: `${siteUrl}/products/sanwaro`,
+    ...products.map((product) => ({
+      url: `${siteUrl}${productPath(product.slug)}`,
       lastModified: TODAY,
-      changeFrequency: 'monthly',
+      changeFrequency: 'monthly' as const,
       priority: 0.9,
-    },
+    })),
     {
       url: `${siteUrl}/contact`,
       lastModified: TODAY,

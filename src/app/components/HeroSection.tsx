@@ -17,7 +17,7 @@ const stats = [
   { value: 'Free', label: 'Demo' },
   { value: '1 Month', label: 'Free Trial*' },
   { value: '₹3,000', label: 'Starting / mo' },
-  { value: '24/7', label: 'Support' },
+  { value: 'Monthly', label: 'Support' },
 ];
 
 export default function HeroSection() {
@@ -225,7 +225,7 @@ export default function HeroSection() {
                   {[
                     { icon: 'RocketLaunchIcon', label: 'Quick Setup', val: 'Fast', color: '#a78bfa' },
                     { icon: 'ShieldCheckIcon', label: 'Free Trial', val: '1 Month', color: '#22c55e' },
-                    { icon: 'PhoneIcon', label: 'Support', val: '24/7', color: '#00D4FF' },
+                    { icon: 'PhoneIcon', label: 'Support', val: 'Monthly', color: '#00D4FF' },
                   ].map((m) => (
                     <div
                       key={m.label}

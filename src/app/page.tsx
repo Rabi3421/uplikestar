@@ -15,7 +15,7 @@ import { faqItems, siteConfig, siteUrl, targetKeywords } from '@/app/seo';
 export const metadata: Metadata = {
   title: 'RNP Tech Solutions | Professional Websites & Business Management Systems for Local Businesses',
   description:
-    'RNP Tech Solutions provides professional websites and business management systems for salons, schools, clinics, pharmacies, restaurants, gyms, and other local businesses. Affordable monthly plans, free demo available.',
+    'RNP Tech Solutions, Baleswar, Odisha, provides professional websites and business management systems for salons, schools, clinics, pharmacies, restaurants, gyms, and other local businesses. Affordable monthly plans, free demo available.',
   keywords: targetKeywords,
   alternates: {
     canonical: '/',

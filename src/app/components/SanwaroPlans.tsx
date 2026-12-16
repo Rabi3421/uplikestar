@@ -1,35 +1,7 @@
 import React from 'react';
 
 import Icon from '@/components/ui/AppIcon';
-
-export const sanwaroPlans = [
-  {
-    name: 'Basic',
-    monthly: 100,
-    yearly: 1000,
-    features: [
-      'Online bookings, walk-in queue and calendar',
-      'Billing (POS)',
-      'Staff management and client records',
-      'Up to 5 service staff',
-      'Reports with 7 days of history',
-    ],
-  },
-  {
-    name: 'Pro',
-    monthly: 200,
-    yearly: 2000,
-    features: [
-      'Everything in Basic',
-      'Up to 20 staff, including front desk',
-      'Reports with full history',
-      'Packages, memberships and offers',
-      'Loyalty and WhatsApp marketing',
-    ],
-  },
-];
-
-export const formatRupees = (amount: number) => `₹${amount.toLocaleString('en-IN')}`;
+import { formatRupees, sanwaroPlans } from '@/app/products/products';
 
 export default function SanwaroPlans() {
   return (

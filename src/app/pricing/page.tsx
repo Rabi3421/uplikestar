@@ -10,7 +10,7 @@ import { siteConfig, siteUrl } from '@/app/seo';
 export const metadata: Metadata = {
   title: 'Pricing | RNP Tech Solutions — Affordable Monthly Plans for Local Businesses',
   description:
-    'RNP Tech Solutions offers affordable monthly plans for local businesses. Essential Digital Plan at ₹3,000/month and Complete Business Management Plan at ₹4,000/month. Free demo available.',
+    'Service plans from RNP Tech Solutions, Baleswar, Odisha: Essential Digital Plan ₹3,000/month and Complete Business Management Plan ₹4,000/month. Sanwaro salon software from ₹100/month.',
   alternates: {
     canonical: '/pricing',
   },
@@ -58,7 +58,8 @@ const pricingNotes = [
   'Free demo available for all businesses.',
   '1-month free trial may be available for selected businesses.',
   'Pricing may vary based on business category, selected features, custom requirements, and support needs.',
-  'Taxes, third-party services, domain, hosting, paid ads, SMS, WhatsApp API, or external tools may be charged separately where applicable.',
+  'Prices shown are the final amount payable.',
+  'For service clients, third-party costs such as domain, hosting, paid ads, SMS or the WhatsApp API may be billed separately by agreement.',
 ];
 
 export default function PricingPage() {

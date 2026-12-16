@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -42,20 +43,20 @@ export default function ServiceLandingPage({ service }: ServiceLandingPageProps)
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <a
+              <Link
                 href="/#contact"
                 className="btn-primary px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2"
               >
                 <span>Request a Consultation</span>
                 <Icon name="ArrowRightIcon" size={18} className="text-white" />
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/#services"
                 className="btn-outline px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2"
               >
                 <span>Explore All Services</span>
                 <Icon name="Squares2X2Icon" size={18} />
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -212,10 +213,10 @@ export default function ServiceLandingPage({ service }: ServiceLandingPageProps)
               Talk to RNP Tech Solutions about your current process, growth goals, and operational bottlenecks. We will recommend the most practical digital solution for your business.
             </p>
           </div>
-          <a href="/#contact" className="btn-primary px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2 whitespace-nowrap">
+          <Link href="/#contact" className="btn-primary px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2 whitespace-nowrap">
             <span>Book a Free Consultation</span>
             <Icon name="ArrowRightIcon" size={18} className="text-white" />
-          </a>
+          </Link>
         </div>
       </section>
 

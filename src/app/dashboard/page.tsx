@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 
@@ -65,9 +66,9 @@ export default async function DashboardPage() {
       <div className="min-h-screen w-full overflow-x-hidden lg:pl-[280px]">
         <aside className="fixed inset-y-0 left-0 z-50 hidden w-[280px] border-r border-[#20234A] bg-[#070A20] lg:flex lg:flex-col">
           <div className="border-b border-[#20234A] px-7 py-6">
-            <a href="/" aria-label="RNP Tech Solutions home" className="inline-flex">
+            <Link href="/" aria-label="RNP Tech Solutions home" className="inline-flex">
               <AppLogo width={230} height={50} imageClassName="h-11 w-auto" />
-            </a>
+            </Link>
           </div>
 
           <nav className="min-h-0 flex-1 overflow-y-auto px-4 py-6" aria-label="Dashboard navigation">
@@ -96,9 +97,9 @@ export default async function DashboardPage() {
         <section className="min-w-0 overflow-x-hidden">
           <header className="sticky top-0 z-40 border-b border-[#D5DCEB] bg-white/95 px-5 py-4 backdrop-blur-xl md:px-8">
             <div className="flex items-center justify-between gap-4">
-              <a href="/" aria-label="RNP Tech Solutions home" className="inline-flex lg:hidden">
+              <Link href="/" aria-label="RNP Tech Solutions home" className="inline-flex lg:hidden">
                 <AppLogo width={210} height={46} imageClassName="h-10 w-auto" />
-              </a>
+              </Link>
               <div className="hidden min-w-0 flex-1 items-center gap-3 rounded-[8px] border border-[#CCD5E6] bg-[#F8FAFC] px-4 py-3 lg:flex">
                 <Icon name="MagnifyingGlassIcon" size={18} className="text-[#475569]" />
                 <span className="text-sm font-600 text-[#64748B]">Search enquiries, projects, clients...</span>

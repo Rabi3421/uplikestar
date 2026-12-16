@@ -1,3 +1,5 @@
+import { productPath, products } from '@/app/products/products';
+
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://rnptechsolutions.com';
 
 // Business details: the single source for the footer, contact page, legal pages and structured data.
@@ -12,21 +14,27 @@ const businessAddress = {
   addressCountry: 'IN',
 };
 
+// Change to true when the Sanwaro app is live: the button becomes "Open Sanwaro" and links to SANWARO_URL.
+const SANWARO_LIVE: boolean = false;
+const SANWARO_URL = 'https://sanwaro.rnptechsolutions.com';
+
 export const siteConfig = {
   name: 'RNP Tech Solutions',
   legalName: 'RNP Tech Solutions',
   title: 'Business Website & Management System for Local Businesses | RNP Tech Solutions',
   shortDescription:
-    'Professional websites & management systems for salons, clinics, schools, pharmacies & gyms across India. Free demo, plans from ₹3,000/month.',
+    'Websites and management software for local businesses, from RNP Tech Solutions in Baleswar, Odisha. Free demo, service plans from ₹3,000/month.',
   longDescription:
-    'RNP Tech Solutions sets up professional websites, enquiry systems, and business management dashboards for local businesses across India — salons, schools, clinics, pharmacies, restaurants, gyms, and more — on affordable monthly plans starting at ₹3,000.',
-  founder: 'Rabinarayan Pradhan',
+    'RNP Tech Solutions sets up professional websites, enquiry systems, and business management dashboards for local businesses across India — salons, schools, clinics, pharmacies, restaurants, gyms, and more — on affordable monthly plans starting at ₹3,000. Based in Baleswar, Odisha, it also builds its own software products, starting with Sanwaro, salon management software.',
+  owner: 'Rabinarayan Pradhan',
   email: businessEmail,
   phone: businessPhone,
   whatsapp: businessPhone.replace(/\D/g, ''),
   address: businessAddress,
   formattedAddress: `${businessAddress.streetAddress}, ${businessAddress.addressLocality}, ${businessAddress.addressRegion} – ${businessAddress.postalCode}, India`,
-  sanwaroUrl: 'https://sanwaro.rnptechsolutions.com',
+  location: `${businessAddress.addressLocality}, ${businessAddress.addressRegion}`,
+  sanwaroLive: SANWARO_LIVE,
+  sanwaroUrl: SANWARO_URL,
   ogImage: '/assets/images/consultation.png',
 };
 
@@ -105,21 +113,13 @@ export const organizationSchema = {
   telephone: siteConfig.phone,
   founder: {
     '@type': 'Person',
-    name: siteConfig.founder,
+    name: siteConfig.owner,
   },
-  priceRange: '₹3,000 – ₹4,000/month',
+  priceRange: '₹100 – ₹4,000/month',
   address: {
     '@type': 'PostalAddress',
     ...siteConfig.address,
   },
-  openingHoursSpecification: [
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00',
-      closes: '18:00',
-    },
-  ],
   areaServed: [
     {
       '@type': 'Country',
@@ -143,12 +143,6 @@ export const organizationSchema = {
       availableLanguage: ['English', 'Hindi'],
     },
   ],
-  sameAs: [
-    'https://www.facebook.com/rnptechsolutions',
-    'https://www.instagram.com/rnptechsolutions',
-    'https://www.linkedin.com/company/rnptechsolutions',
-    'https://twitter.com/rnptechsolutions',
-  ],
   knowsAbout: [
     'Business Website Development',
     'Business Management Software',
@@ -164,7 +158,7 @@ export const organizationSchema = {
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'Business Website and Management System Plans',
+    name: 'Business Website and Management System Plans and Software Products',
     itemListElement: [
       {
         '@type': 'Offer',
@@ -204,6 +198,25 @@ export const organizationSchema = {
           name: siteConfig.legalName,
         },
       },
+      ...products.map((product) => ({
+        '@type': 'Offer',
+        name: product.name,
+        url: `${siteUrl}${productPath(product.slug)}`,
+        itemOffered: {
+          '@type': 'SoftwareApplication',
+          name: product.name,
+          description: product.description,
+          applicationCategory: 'BusinessApplication',
+          operatingSystem: 'Web',
+          url: `${siteUrl}${productPath(product.slug)}`,
+        },
+        priceSpecification: {
+          '@type': 'UnitPriceSpecification',
+          minPrice: product.fromPrice,
+          priceCurrency: 'INR',
+          billingDuration: 'P1M',
+        },
+      })),
     ],
   },
 };

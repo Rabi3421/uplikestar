@@ -1,6 +1,7 @@
 'use client';
 
 import { FormEvent, useState } from 'react';
+import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 
 import Icon from '@/components/ui/AppIcon';
@@ -59,9 +60,9 @@ export default function LoginForm() {
           />
           <div className="absolute inset-0 bg-gradient-to-br from-[#070822]/95 via-[#1B1464]/86 to-[#0D0D1A]/92" />
           <div className="relative z-10 flex h-full min-h-[680px] flex-col justify-between p-10 xl:p-12">
-            <a href="/" aria-label="RNP Tech Solutions home" className="inline-flex w-fit">
+            <Link href="/" aria-label="RNP Tech Solutions home" className="inline-flex w-fit">
               <AppLogo width={270} height={58} imageClassName="h-14 w-auto" />
-            </a>
+            </Link>
 
             <div className="max-w-xl">
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-2">
@@ -92,9 +93,9 @@ export default function LoginForm() {
         </section>
 
         <section className="mx-auto w-full max-w-[520px]">
-          <a href="/" aria-label="RNP Tech Solutions home" className="mb-8 inline-flex lg:hidden">
+          <Link href="/" aria-label="RNP Tech Solutions home" className="mb-8 inline-flex lg:hidden">
             <AppLogo width={240} height={52} imageClassName="h-12 w-auto" />
-          </a>
+          </Link>
 
           <div className="rounded-[28px] border border-border bg-white p-6 shadow-[0_24px_70px_rgba(27,20,100,0.14)] sm:p-8">
             <div className="mb-8">
@@ -181,13 +182,13 @@ export default function LoginForm() {
             </div>
           </div>
 
-          <a
+          <Link
             href="/"
             className="mx-auto mt-6 flex w-fit items-center gap-2 text-sm font-700 text-muted-foreground transition-colors hover:text-primary"
           >
             <Icon name="ArrowLeftIcon" size={16} />
             <span>Back to public website</span>
-          </a>
+          </Link>
         </section>
       </div>
     </main>

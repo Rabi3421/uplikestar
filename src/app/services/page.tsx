@@ -10,7 +10,7 @@ import { siteConfig, siteUrl } from '@/app/seo';
 export const metadata: Metadata = {
   title: 'Services | RNP Tech Solutions',
   description:
-    'Explore RNP Tech Solutions services including professional business website setup, business management software, enquiry and booking systems, role-based dashboards, customer and staff management, and monthly support.',
+    'Explore services from RNP Tech Solutions, Baleswar, Odisha, including professional business website setup, business management software, enquiry and booking systems, role-based dashboards, customer and staff management, and monthly support.',
   alternates: {
     canonical: '/services',
   },

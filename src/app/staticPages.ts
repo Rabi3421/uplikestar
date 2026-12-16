@@ -41,19 +41,35 @@ export const staticPages: StaticPageData[] = [
     title: 'About RNP Tech Solutions',
     metaTitle: 'About RNP Tech Solutions | Digital Solutions for Local and Small Businesses',
     metaDescription:
-      'Learn about RNP Tech Solutions, a technology company helping salons, schools, clinics, pharmacies, restaurants, gyms, and local businesses go online and manage operations digitally.',
+      'Learn about RNP Tech Solutions, a technology business in Baleswar, Odisha, helping salons, schools, clinics, pharmacies, restaurants, gyms, and local businesses go online and manage operations digitally.',
     eyebrow: 'About RNP Tech Solutions',
     heroTitle: 'A Practical Technology Partner for Local and Small Businesses',
     heroSubtitle:
       'RNP Tech Solutions helps business owners go online, get more enquiries, and manage daily operations through professional websites and easy-to-use business management systems.',
     intro:
-      'RNP Tech Solutions is a technology business based in Baleswar, Odisha, founded by Rabinarayan Pradhan. We build websites, management software and business dashboards that help local businesses across India go digital.',
+      `RNP Tech Solutions is a technology business based in ${siteConfig.location}, founded by ${siteConfig.owner}. We build websites, management software and business dashboards that help local businesses across India go digital.`,
     sections: [
       {
         title: 'Who We Are',
         paragraphs: [
           'We work with salon owners, school managers, clinic operators, pharmacy owners, restaurant managers, gym owners, retail shop owners, travel agencies, real estate agencies, and other service-based businesses throughout India.',
           'We work directly with local business owners to understand their real operational challenges. We know that most local business owners are not looking for complicated software — they need a professional online presence, a way to receive and manage customer enquiries, and a simple system to handle daily operations without needing technical knowledge.',
+        ],
+      },
+      {
+        title: 'What We Do',
+        paragraphs: [
+          'We work in two ways: we provide digital services to local businesses, and we build our own software products.',
+          'Our first product is Sanwaro, salon management software for online bookings, walk-in queue, calendar, billing, staff management, client records and reports.',
+        ],
+        bullets: [
+          'Business websites',
+          'Custom software',
+          'Business automation',
+          'Role-based dashboards',
+          'Customer and staff management',
+          'Monthly support and maintenance',
+          'Our own products, starting with Sanwaro',
         ],
       },
       {
@@ -197,7 +213,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Updates to This Policy',
         paragraphs: [
           'RNP Tech Solutions may update this privacy policy from time to time. When significant changes are made, we will update the date on this page. Continued use of our website or services after updates constitutes acceptance of the revised policy.',
-          `For questions about this privacy policy, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
+          `For questions about this privacy policy, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}.`,
         ],
       },
     ],
@@ -310,13 +326,13 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Governing Law',
         paragraphs: [
-          'These terms are governed by the laws of India. Any dispute will be subject to the exclusive jurisdiction of the courts at Baleswar, Odisha.',
+          `These terms are governed by the laws of India. Any dispute will be subject to the exclusive jurisdiction of the courts at ${siteConfig.location}.`,
         ],
       },
       {
         title: 'Contact',
         paragraphs: [
-          `For questions, disputes, or clarifications regarding these terms, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
+          `For questions, disputes, or clarifications regarding these terms, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}.`,
         ],
       },
     ],
@@ -694,7 +710,7 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Contact for Refund or Cancellation Requests',
         paragraphs: [
-          `To raise a refund or cancellation request, please contact us at ${siteConfig.email} or call ${siteConfig.phone}. Please provide your business name, registered contact details, and the reason for your request.`,
+          `To raise a refund or cancellation request, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}. Please provide your business name, registered contact details, and the reason for your request.`,
         ],
       },
     ],
@@ -749,11 +765,11 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Accepted Payment Methods',
         paragraphs: [
-          'Payments can be made through UPI, bank transfer, or other payment methods as agreed with our team, or online via Razorpay (UPI, cards, net banking). Payment details will be shared at the time of service activation and in monthly billing communications.',
+          'Payments can be made online via Razorpay (UPI, cards, net banking), or by UPI or bank transfer as agreed with our team. Payment details will be shared at the time of service activation and in monthly billing communications.',
         ],
       },
       {
-        title: 'Payment Processing and Service Delivery',
+        title: 'Service Delivery (Shipping) Policy',
         paragraphs: [
           'Payments are processed securely by Razorpay. All our services are delivered online. For Sanwaro, access is activated immediately after a successful payment, and a receipt is emailed. No physical goods are shipped.',
         ],
@@ -768,7 +784,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Pricing Updates',
         paragraphs: [
           'RNP Tech Solutions may update subscription pricing or billing terms with prior communication. Any pricing changes will be communicated at least 15 days in advance, giving clients the opportunity to review and decide on continuation.',
-          `For payment-related queries, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
+          `For payment-related queries, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}.`,
         ],
       },
     ],
@@ -846,7 +862,7 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Contact',
         paragraphs: [
-          `If you have any questions or concerns about this disclaimer, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
+          `If you have any questions or concerns about this disclaimer, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}.`,
         ],
       },
     ],
@@ -912,7 +928,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Updates to This Cookie Policy',
         paragraphs: [
           'RNP Tech Solutions may update this cookie policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of our website after changes to this policy constitutes acceptance of the updated policy.',
-          `For questions about our use of cookies, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
+          `For questions about our use of cookies, please contact us at ${siteConfig.email}, call ${siteConfig.phone}, or write to ${siteConfig.name}, ${siteConfig.formattedAddress}.`,
         ],
       },
     ],

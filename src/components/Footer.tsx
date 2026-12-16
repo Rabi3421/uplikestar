@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 import { siteConfig } from '@/app/seo';
 import AppIcon from '@/components/ui/AppIcon';
@@ -17,7 +18,7 @@ const serviceLinks = [
 const companyLinks = [
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
-  { label: 'Products', href: '/products/sanwaro' },
+  { label: 'Products', href: '/products' },
   { label: 'Industries', href: '/industries' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'FAQ', href: '/faq' },
@@ -89,13 +90,13 @@ export default function Footer() {
 
         <div className="grid lg:grid-cols-[1.2fr_0.9fr_0.9fr_1fr] gap-10 py-6">
           <div className="space-y-5 max-w-sm">
-            <a href="/" aria-label="RNP Tech Solutions home" className="flex items-center gap-3">
+            <Link href="/" aria-label="RNP Tech Solutions home" className="flex items-center gap-3">
               <AppLogo
                 width={260}
                 height={56}
                 imageClassName="h-12 w-auto sm:h-14"
               />
-            </a>
+            </Link>
 
             <p className="text-muted-foreground text-sm leading-7">
               RNP Tech Solutions provides professional websites and business management systems
@@ -189,7 +190,7 @@ export default function Footer() {
                   <AppIcon name="MapPinIcon" size={18} className="text-white" />
                 </div>
                 <div>
-                  <p className="text-foreground text-sm font-700 mb-1">Office</p>
+                  <p className="text-foreground text-sm font-700 mb-1">Address</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     {siteConfig.formattedAddress}
                   </p>
@@ -201,7 +202,9 @@ export default function Footer() {
 
         <div className="border-t border-border mt-8 pt-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
           <p className="text-muted-foreground text-sm leading-relaxed">
-            &copy; <CurrentYear /> RNP Tech Solutions. All rights reserved.
+            &copy; <CurrentYear /> {siteConfig.name}. All rights reserved.
+            <br />
+            {siteConfig.name} is a proprietorship owned by {siteConfig.owner}, {siteConfig.location}.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">

@@ -11,7 +11,7 @@ import { siteConfig, siteUrl } from '@/app/seo';
 export const metadata: Metadata = {
   title: 'Contact RNP Tech Solutions | Get Free Demo for Your Business',
   description:
-    'Contact RNP Tech Solutions to get a free demo of our professional website and business management system. We serve salons, schools, clinics, pharmacies, restaurants, gyms, and other local businesses.',
+    'Contact RNP Tech Solutions, Baleswar, Odisha, to get a free demo of our professional website and business management system. We serve salons, schools, clinics, pharmacies, restaurants, gyms, and other local businesses.',
   keywords: [
     'contact RNP Tech Solutions',
     'get free demo business website India',

@@ -7,7 +7,7 @@ import { siteConfig } from '@/app/seo';
 const contactInfo = [
   {
     icon: 'MapPinIcon',
-    label: 'Office Address',
+    label: 'Address',
     value: siteConfig.formattedAddress,
   },
   {
@@ -315,14 +315,14 @@ export default function ContactSection() {
             {/* Google Maps embed */}
             <div className="rounded-3xl overflow-hidden border border-border shadow-sm" style={{ minHeight: '180px' }}>
               <iframe
-                title="RNP Tech Solutions location: Baleswar, Odisha"
-                src="https://www.google.com/maps?q=Baleswar%2C+Odisha%2C+India&output=embed"
+                title={`${siteConfig.name} location: ${siteConfig.location}`}
+                src={`https://www.google.com/maps?q=${encodeURIComponent(`${siteConfig.location}, India`)}&output=embed`}
                 width="100%"
                 height="180"
                 style={{ border: 0 }}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                aria-label="Map showing Baleswar, Odisha, where RNP Tech Solutions is based"
+                aria-label={`Map showing ${siteConfig.location}, where ${siteConfig.name} is based`}
               />
             </div>
 

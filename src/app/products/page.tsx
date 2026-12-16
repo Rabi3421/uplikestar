@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import Icon from '@/components/ui/AppIcon';
-import { formatRupees, sanwaroPlans } from '@/app/components/SanwaroPlans';
+import { formatRupees, productPath, products } from '@/app/products/products';
 import { siteConfig, siteUrl } from '@/app/seo';
 
 const title = 'Products';
-const description = 'Software products from RNP Tech Solutions, including Sanwaro, salon management software.';
+const description = 'Software products from RNP Tech Solutions, Baleswar, Odisha, including Sanwaro, salon management software.';
 const pageUrl = `${siteUrl}/products`;
 
 export const metadata: Metadata = {
@@ -31,15 +31,6 @@ export const metadata: Metadata = {
     images: [siteConfig.ogImage],
   },
 };
-
-const products = [
-  {
-    name: 'Sanwaro',
-    description: 'Salon management software for online bookings, billing, staff and client records.',
-    price: `From ${formatRupees(Math.min(...sanwaroPlans.map((plan) => plan.monthly)))}/month`,
-    href: '/products/sanwaro',
-  },
-];
 
 export default function ProductsPage() {
   const schema = {
@@ -83,13 +74,13 @@ export default function ProductsPage() {
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
           {products.map((product) => (
             <a
-              key={product.name}
-              href={product.href}
+              key={product.slug}
+              href={productPath(product.slug)}
               className="bg-card border border-border rounded-[32px] p-8 md:p-10 shadow-sm hover:shadow-card-hover transition-all"
             >
               <h2 className="text-3xl font-800 text-foreground mb-3">{product.name}</h2>
               <p className="text-base text-muted-foreground leading-relaxed mb-6">{product.description}</p>
-              <p className="text-xl font-700 text-foreground mb-6">{product.price}</p>
+              <p className="text-xl font-700 text-foreground mb-6">From {formatRupees(product.fromPrice)}/month</p>
               <span className="inline-flex items-center gap-2 text-primary text-sm font-600">
                 View {product.name}
                 <Icon name="ArrowRightIcon" size={16} className="text-primary" />

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
 
 import { servicePages } from '@/app/services/servicePages';
 import AppImage from '@/components/ui/AppImage';
@@ -10,7 +11,7 @@ import Icon from '@/components/ui/AppIcon';
 const primaryLinks = [
   { label: 'About', href: '/about' },
   { label: 'Industries', href: '/industries' },
-  { label: 'Products', href: '/products/sanwaro' },
+  { label: 'Products', href: '/products' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'Contact', href: '/contact' },
 ];
@@ -106,13 +107,13 @@ export default function Header() {
       >
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2.5" aria-label="RNP Tech Solutions Home">
+          <Link href="/" className="flex items-center gap-2.5" aria-label="RNP Tech Solutions Home">
             <AppLogo
               width={235}
               height={50}
               imageClassName="h-10 w-auto sm:h-11"
             />
-          </a>
+          </Link>
 
           {/* Desktop Links */}
           <div className="hidden xl:flex items-center gap-8" onMouseLeave={closeDropdowns}>
@@ -148,7 +149,7 @@ export default function Header() {
                         <p className="text-accent text-[11px] font-700 uppercase tracking-[0.24em] mb-3">Services</p>
                         <h3 className="text-white text-lg font-700 leading-snug mb-2">Explore what RNP Tech Solutions builds</h3>
                         <p className="text-white/72 text-sm leading-relaxed mb-4">
-                          Dedicated pages for websites, software, ERP CRM, inventory systems, e-commerce, and automation.
+                          Dedicated pages for websites, software, automation, dashboards, customer and staff management, and support.
                         </p>
                         <a
                           href="/services"

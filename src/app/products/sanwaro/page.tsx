@@ -4,12 +4,13 @@ import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import Icon from '@/components/ui/AppIcon';
-import SanwaroPlans, { sanwaroPlans } from '@/app/components/SanwaroPlans';
+import SanwaroPlans from '@/app/components/SanwaroPlans';
+import { sanwaroPlans } from '@/app/products/products';
 import { siteConfig, siteUrl } from '@/app/seo';
 
 const title = 'Sanwaro: salon management software';
 const description =
-  'Sanwaro is salon management software for online bookings, walk-in queue, calendar, billing, staff, client records and reports. Basic ₹100/month, Pro ₹200/month, with a 30-day free trial.';
+  'Sanwaro is salon management software for online bookings, walk-in queue, calendar, billing, staff, client records and reports. Basic ₹100/month, Pro ₹200/month, with a 30-day free trial. By RNP Tech Solutions, Baleswar, Odisha.';
 const pageUrl = `${siteUrl}/products/sanwaro`;
 
 export const metadata: Metadata = {
@@ -78,7 +79,8 @@ export default function SanwaroPage() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-          { '@type': 'ListItem', position: 2, name: 'Sanwaro', item: pageUrl },
+          { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteUrl}/products` },
+          { '@type': 'ListItem', position: 3, name: 'Sanwaro', item: pageUrl },
         ],
       },
     ],
@@ -110,12 +112,10 @@ export default function SanwaroPage() {
               Online bookings, walk-in queue, calendar, billing (POS), staff management, client records and reports. Pro adds packages, memberships, offers, loyalty and WhatsApp marketing.
             </p>
             <a
-              href={siteConfig.sanwaroUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={siteConfig.sanwaroLive ? siteConfig.sanwaroUrl : '/contact'}
               className="btn-primary px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2"
             >
-              <span>Visit Sanwaro</span>
+              <span>{siteConfig.sanwaroLive ? 'Open Sanwaro' : 'Request access'}</span>
               <Icon name="ArrowUpRightIcon" size={18} className="text-white" />
             </a>
             <p className="text-white/65 text-sm mt-6">Sanwaro is a product of RNP Tech Solutions.</p>
