@@ -1,14 +1,14 @@
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://rnptechsolutions.com';
 
 // Business details: the single source for the footer, contact page, legal pages and structured data.
-// Replace every [PLACEHOLDER] below before deploying. They must match the Udyam registration and Razorpay KYC.
-const businessEmail = '[BUSINESS EMAIL]';
-const businessPhone = '[PHONE]'; // Include the country code, e.g. +91 followed by the number. Also used for WhatsApp.
+// These must match the Udyam registration and Razorpay KYC.
+const businessEmail = 'info@rnptechsolutions.com';
+const businessPhone = '+91 9078148246'; // Include the country code. Also used for WhatsApp.
 const businessAddress = {
-  streetAddress: '[FULL ADDRESS AS IN UDYAM]',
+  streetAddress: 'Rupakhanda, PO: Rupkhand',
   addressLocality: 'Baleswar',
   addressRegion: 'Odisha',
-  postalCode: '[PIN]',
+  postalCode: '756051',
   addressCountry: 'IN',
 };
 
@@ -26,7 +26,7 @@ export const siteConfig = {
   whatsapp: businessPhone.replace(/\D/g, ''),
   address: businessAddress,
   formattedAddress: `${businessAddress.streetAddress}, ${businessAddress.addressLocality}, ${businessAddress.addressRegion} – ${businessAddress.postalCode}, India`,
-  sanwaroUrl: '[SANWARO_URL]',
+  sanwaroUrl: 'https://sanwaro.rnptechsolutions.com',
   ogImage: '/assets/images/consultation.png',
 };
 

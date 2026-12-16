@@ -749,7 +749,7 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Accepted Payment Methods',
         paragraphs: [
-          'Payments can be made through UPI, bank transfer, or other payment methods as agreed with our team. Payment details will be shared at the time of service activation and in monthly billing communications.',
+          'Payments can be made through UPI, bank transfer, or other payment methods as agreed with our team, or online via Razorpay (UPI, cards, net banking). Payment details will be shared at the time of service activation and in monthly billing communications.',
         ],
       },
       {
