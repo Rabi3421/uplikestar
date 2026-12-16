@@ -6,8 +6,6 @@ import HeroSection from '@/app/components/HeroSection';
 import AboutSection from '@/app/components/AboutSection';
 import ServicesSection from '@/app/components/ServicesSection';
 import WhyChooseUs from '@/app/components/WhyChooseUs';
-import PortfolioSection from '@/app/components/PortfolioSection';
-import TestimonialsSection from '@/app/components/TestimonialsSection';
 import CTABanner from '@/app/components/CTABanner';
 import ContactSection from '@/app/components/ContactSection';
 import AnimationProvider from '@/app/components/AnimationProvider';
@@ -89,8 +87,6 @@ export default function HomePage() {
       <AboutSection />
       <ServicesSection />
       <WhyChooseUs />
-      <PortfolioSection />
-      <TestimonialsSection />
       <CTABanner />
       <SEOContentSection />
       <ContactSection />

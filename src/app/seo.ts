@@ -1,5 +1,17 @@
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://rnptechsolutions.com';
 
+// Business details: the single source for the footer, contact page, legal pages and structured data.
+// Replace every [PLACEHOLDER] below before deploying. They must match the Udyam registration and Razorpay KYC.
+const businessEmail = '[BUSINESS EMAIL]';
+const businessPhone = '[PHONE]'; // Include the country code, e.g. +91 followed by the number. Also used for WhatsApp.
+const businessAddress = {
+  streetAddress: '[FULL ADDRESS AS IN UDYAM]',
+  addressLocality: 'Baleswar',
+  addressRegion: 'Odisha',
+  postalCode: '[PIN]',
+  addressCountry: 'IN',
+};
+
 export const siteConfig = {
   name: 'RNP Tech Solutions',
   legalName: 'RNP Tech Solutions',
@@ -8,17 +20,13 @@ export const siteConfig = {
     'Professional websites & management systems for salons, clinics, schools, pharmacies & gyms across India. Free demo, plans from ₹3,000/month.',
   longDescription:
     'RNP Tech Solutions sets up professional websites, enquiry systems, and business management dashboards for local businesses across India — salons, schools, clinics, pharmacies, restaurants, gyms, and more — on affordable monthly plans starting at ₹3,000.',
-  email: 'info@rnptechsolutions.com',
-  phone: '+91 9078148246',
-  whatsapp: '919078148246',
-  address: {
-    streetAddress: 'A-142, Sector 63',
-    addressLocality: 'Noida',
-    addressRegion: 'Uttar Pradesh',
-    postalCode: '201301',
-    addressCountry: 'IN',
-  },
-  foundingDate: '2018',
+  founder: 'Rabinarayan Pradhan',
+  email: businessEmail,
+  phone: businessPhone,
+  whatsapp: businessPhone.replace(/\D/g, ''),
+  address: businessAddress,
+  formattedAddress: `${businessAddress.streetAddress}, ${businessAddress.addressLocality}, ${businessAddress.addressRegion} – ${businessAddress.postalCode}, India`,
+  sanwaroUrl: '[SANWARO_URL]',
   ogImage: '/assets/images/consultation.png',
 };
 
@@ -36,7 +44,7 @@ export const targetKeywords = [
   'small business website India',
   'website and dashboard for business India',
   'monthly business website plan India',
-  'business website Noida',
+  'business website Baleswar',
   'RNP Tech Solutions',
 ];
 
@@ -95,18 +103,15 @@ export const organizationSchema = {
   description: siteConfig.longDescription,
   email: siteConfig.email,
   telephone: siteConfig.phone,
-  foundingDate: siteConfig.foundingDate,
+  founder: {
+    '@type': 'Person',
+    name: siteConfig.founder,
+  },
   priceRange: '₹3,000 – ₹4,000/month',
   address: {
     '@type': 'PostalAddress',
     ...siteConfig.address,
   },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 28.62723,
-    longitude: 77.37695,
-  },
-  hasMap: 'https://maps.app.goo.gl/noida-sector-63',
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',

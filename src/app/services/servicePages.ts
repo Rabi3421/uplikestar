@@ -51,7 +51,7 @@ export const servicePages: ServicePageData[] = [
       'school website development India',
       'clinic website setup India',
       'affordable business website monthly plan India',
-      'business website Noida',
+      'business website Baleswar',
     ],
     deliverables: [
       'Professional business website with your branding and business details',
@@ -507,9 +507,7 @@ export function getServiceSchema(service: ServicePageData) {
           telephone: siteConfig.phone,
           address: {
             '@type': 'PostalAddress',
-            addressLocality: 'Noida',
-            addressRegion: 'Uttar Pradesh',
-            addressCountry: 'IN',
+            ...siteConfig.address,
           },
         },
         areaServed: {

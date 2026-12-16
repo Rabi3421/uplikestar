@@ -3,7 +3,7 @@ import { siteUrl } from '@/app/seo';
 import { servicePages } from '@/app/services/servicePages';
 import { staticPages } from '@/app/staticPages';
 
-const TODAY = new Date('2026-06-30');
+const TODAY = new Date('2026-12-16');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -26,22 +26,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/contact`,
+      url: `${siteUrl}/products/sanwaro`,
       lastModified: TODAY,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/portfolio`,
+      url: `${siteUrl}/contact`,
       lastModified: TODAY,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${siteUrl}/testimonials`,
-      lastModified: TODAY,
-      changeFrequency: 'weekly',
-      priority: 0.7,
+      changeFrequency: 'monthly',
+      priority: 0.9,
     },
     ...staticPages.map((page) => ({
       url: `${siteUrl}${page.path}`,

@@ -47,20 +47,20 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'RNP Tech Solutions helps business owners go online, get more enquiries, and manage daily operations through professional websites and easy-to-use business management systems.',
     intro:
-      'RNP Tech Solutions is a technology company focused on one goal: helping local and small businesses grow digitally. We provide professional websites, business dashboards, enquiry systems, and management tools that are simple to use, affordable to maintain, and built specifically for the needs of Indian service-based businesses.',
+      'RNP Tech Solutions is a technology business based in Baleswar, Odisha, founded by Rabinarayan Pradhan. We build websites, management software and business dashboards that help local businesses across India go digital.',
     sections: [
       {
         title: 'Who We Are',
         paragraphs: [
-          'RNP Tech Solutions is a Noida-based technology company founded in 2018, serving local and small business owners across India. Based in Sector 63, Noida, Uttar Pradesh, we work with salon owners, school managers, clinic operators, pharmacy owners, restaurant managers, gym owners, retail shop owners, travel agencies, real estate agencies, and other service-based businesses throughout India.',
-          'Our team has spent years working directly with local business owners to understand their real operational challenges. We know that most local business owners are not looking for complicated software — they need a professional online presence, a way to receive and manage customer enquiries, and a simple system to handle daily operations without needing technical knowledge.',
+          'We work with salon owners, school managers, clinic operators, pharmacy owners, restaurant managers, gym owners, retail shop owners, travel agencies, real estate agencies, and other service-based businesses throughout India.',
+          'We work directly with local business owners to understand their real operational challenges. We know that most local business owners are not looking for complicated software — they need a professional online presence, a way to receive and manage customer enquiries, and a simple system to handle daily operations without needing technical knowledge.',
         ],
       },
       {
         title: 'Why We Started',
         paragraphs: [
-          'When we started RNP Tech Solutions in 2018, we noticed a clear gap: local businesses across India — salons, clinics, schools, pharmacies — were losing customers every day simply because they had no online presence and no proper enquiry management system. Customers who searched for services online could not find them. Enquiries went unanswered. Appointments were missed.',
-          'We built RNP Tech Solutions to solve exactly these problems. Starting in Noida, we developed a practical system that gives every local business a professional website, an enquiry management tool, and a simple business dashboard — without requiring technical knowledge or heavy upfront investment. Since 2018, we have helped local businesses across India go digital on affordable monthly plans.',
+          'When we started RNP Tech Solutions, we noticed a clear gap: local businesses across India — salons, clinics, schools, pharmacies — were losing customers every day simply because they had no online presence and no proper enquiry management system. Customers who searched for services online could not find them. Enquiries went unanswered. Appointments were missed.',
+          'We built RNP Tech Solutions to solve exactly these problems. We developed a practical system that gives every local business a professional website, an enquiry management tool, and a simple business dashboard — without requiring technical knowledge or heavy upfront investment. We help local businesses across India go digital on affordable monthly plans.',
         ],
       },
       {
@@ -128,7 +128,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'This privacy policy explains what information we collect, how we use it, how we protect it, and your rights regarding the data you share with RNP Tech Solutions.',
     intro:
-      'Last Updated: June 2026. RNP Tech Solutions is committed to protecting the privacy of every client and website visitor. This policy outlines how we collect, use, store, share, and protect information provided through our website, enquiry forms, service interactions, and business communications. By using our website or engaging with our services, you agree to the practices described in this policy.',
+      'Last Updated: 16 December 2026. RNP Tech Solutions is committed to protecting the privacy of every client and website visitor. This policy outlines how we collect, use, store, share, and protect information provided through our website, enquiry forms, service interactions, and business communications. By using our website or engaging with our services, you agree to the practices described in this policy.',
     sections: [
       {
         title: 'Information We Collect',
@@ -197,7 +197,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Updates to This Policy',
         paragraphs: [
           'RNP Tech Solutions may update this privacy policy from time to time. When significant changes are made, we will update the date on this page. Continued use of our website or services after updates constitutes acceptance of the revised policy.',
-          'For questions about this privacy policy, please contact us at info@rnptechsolutions.com or call +91 9078148246.',
+          `For questions about this privacy policy, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
         ],
       },
     ],
@@ -214,7 +214,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'These terms govern the use of our website and services, your subscription, payment obligations, and the relationship between you and RNP Tech Solutions.',
     intro:
-      'Last Updated: June 2026. By accessing the RNP Tech Solutions website, submitting an enquiry, signing up for a free demo, or subscribing to any of our services, you agree to these terms and conditions. Please read them carefully. These terms apply to all clients, visitors, and users of our website and services.',
+      'Last Updated: 16 December 2026. By accessing the RNP Tech Solutions website, submitting an enquiry, signing up for a free demo, or subscribing to any of our services, you agree to these terms and conditions. Please read them carefully. These terms apply to all clients, visitors, and users of our website and services.',
     sections: [
       {
         title: 'Acceptance of Terms',
@@ -235,6 +235,12 @@ export const staticPages: StaticPageData[] = [
           'Our services are provided on a monthly subscription basis. The applicable plan and monthly fee are agreed upon at the time of signup or service activation.',
           'Monthly subscription fees are due by the 5th of every month. A grace period may be provided until the 10th of the month. If payment is not received after the grace period, services may be temporarily paused. Services will be resumed after the pending payment is cleared.',
           'RNP Tech Solutions reserves the right to update pricing or plan details with prior communication to the client.',
+        ],
+      },
+      {
+        title: 'Sanwaro subscriptions',
+        paragraphs: [
+          'Sanwaro plans (Basic and Pro) are prepaid for a month (30 days) or a year (365 days) and do not renew automatically. Paying during the free trial starts the paid term when the trial ends. When a plan ends, the salon has 3 days of grace; after that, new online bookings, walk-ins and sales pause until a plan is chosen. The salon\'s data is not deleted. Upgrades from Basic to Pro are charged for the remaining paid days.',
         ],
       },
       {
@@ -304,13 +310,13 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Governing Law',
         paragraphs: [
-          'These terms and conditions are governed by and construed in accordance with the laws of India. Any disputes arising under these terms shall be subject to the jurisdiction of courts in Noida, Uttar Pradesh, India.',
+          'These terms are governed by the laws of India. Any dispute will be subject to the exclusive jurisdiction of the courts at Baleswar, Odisha.',
         ],
       },
       {
         title: 'Contact',
         paragraphs: [
-          'For questions, disputes, or clarifications regarding these terms, please contact us at info@rnptechsolutions.com or call +91 9078148246.',
+          `For questions, disputes, or clarifications regarding these terms, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
         ],
       },
     ],
@@ -327,7 +333,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'We make going digital simple for local businesses across India. Here is exactly what happens from your first conversation with us to your business going live online.',
     intro:
-      'RNP Tech Solutions follows a clear, straightforward process for every local business we work with — whether it is a salon in Noida, a school in Mumbai, a clinic in Delhi, or a pharmacy anywhere in India. We handle everything from setup to go-live so you never have to figure out the technical side yourself.',
+      'RNP Tech Solutions follows a clear, straightforward process for every local business we work with — whether it is a salon in Baleswar, a school in Mumbai, a clinic in Delhi, or a pharmacy anywhere in India. We handle everything from setup to go-live so you never have to figure out the technical side yourself.',
     sections: [
       {
         title: 'Step 1 — Free Demo Call',
@@ -635,7 +641,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'This policy explains our position on refunds, cancellations, and third-party charges for clients subscribed to RNP Tech Solutions services.',
     intro:
-      'Last Updated: June 2026. RNP Tech Solutions is committed to delivering value through our website and business management system services. This refund and cancellation policy outlines the conditions under which refunds may or may not be applicable, how to cancel your subscription, and important notes regarding third-party service charges.',
+      'Last Updated: 16 December 2026. RNP Tech Solutions is committed to delivering value through our website and business management system services. This refund and cancellation policy outlines the conditions under which refunds may or may not be applicable, how to cancel your subscription, and important notes regarding third-party service charges.',
     sections: [
       {
         title: 'Setup and Customization Charges',
@@ -654,8 +660,14 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Cancellation of Subscription',
         paragraphs: [
-          'You may cancel your monthly subscription at any time by informing RNP Tech Solutions in writing before the start of the next billing cycle. Written communication can be sent to info@rnptechsolutions.com or through WhatsApp.',
+          `You may cancel your monthly subscription at any time by informing RNP Tech Solutions in writing before the start of the next billing cycle. Written communication can be sent to ${siteConfig.email} or through WhatsApp.`,
           'If cancellation notice is received before the next billing date, you will not be charged for the following month. Access to the website and dashboard may continue until the end of the current paid period, after which services will be suspended.',
+        ],
+      },
+      {
+        title: 'Sanwaro subscriptions',
+        paragraphs: [
+          `Sanwaro plan payments are non-refundable once the paid term has started. Duplicate or wrongly charged payments are refunded in full within 7–14 business days after you report them to ${siteConfig.email}. As plans don't renew automatically, there is nothing to cancel: a plan simply ends at the end of the paid term.`,
         ],
       },
       {
@@ -682,7 +694,7 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Contact for Refund or Cancellation Requests',
         paragraphs: [
-          'To raise a refund or cancellation request, please contact us at info@rnptechsolutions.com or call +91 9078148246. Please provide your business name, registered contact details, and the reason for your request.',
+          `To raise a refund or cancellation request, please contact us at ${siteConfig.email} or call ${siteConfig.phone}. Please provide your business name, registered contact details, and the reason for your request.`,
         ],
       },
     ],
@@ -699,7 +711,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'This policy explains our billing cycle, payment due dates, grace period, and what happens when payment is delayed or missed.',
     intro:
-      'Last Updated: June 2026. RNP Tech Solutions provides services on a monthly subscription basis. This payment policy outlines the billing schedule, payment expectations, grace period terms, and the consequences of delayed or missed payments. By subscribing to our services, you agree to this payment policy.',
+      'Last Updated: 16 December 2026. RNP Tech Solutions provides services on a monthly subscription basis. This payment policy outlines the billing schedule, payment expectations, grace period terms, and the consequences of delayed or missed payments. By subscribing to our services, you agree to this payment policy.',
     sections: [
       {
         title: 'Monthly Payment Due Date',
@@ -741,6 +753,12 @@ export const staticPages: StaticPageData[] = [
         ],
       },
       {
+        title: 'Payment Processing and Service Delivery',
+        paragraphs: [
+          'Payments are processed securely by Razorpay. All our services are delivered online. For Sanwaro, access is activated immediately after a successful payment, and a receipt is emailed. No physical goods are shipped.',
+        ],
+      },
+      {
         title: 'Third-Party Charges',
         paragraphs: [
           'Any applicable charges for third-party services such as domain registration, paid advertising, SMS services, WhatsApp API, hosting upgrades, or external tools will be billed separately and are not included in the standard monthly subscription fee unless explicitly agreed otherwise.',
@@ -750,7 +768,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Pricing Updates',
         paragraphs: [
           'RNP Tech Solutions may update subscription pricing or billing terms with prior communication. Any pricing changes will be communicated at least 15 days in advance, giving clients the opportunity to review and decide on continuation.',
-          'For payment-related queries, please contact us at info@rnptechsolutions.com or call +91 9078148246.',
+          `For payment-related queries, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
         ],
       },
     ],
@@ -767,7 +785,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'This disclaimer explains the limitations of our services, what we are responsible for, and what falls outside the scope of our guarantees.',
     intro:
-      'Last Updated: June 2026. RNP Tech Solutions provides professional websites, business management systems, and digital support services for local and small businesses. This disclaimer outlines the boundaries of our service responsibilities and the factors that are outside our control or guarantee.',
+      'Last Updated: 16 December 2026. RNP Tech Solutions provides professional websites, business management systems, and digital support services for local and small businesses. This disclaimer outlines the boundaries of our service responsibilities and the factors that are outside our control or guarantee.',
     sections: [
       {
         title: 'Nature of Our Services',
@@ -828,7 +846,7 @@ export const staticPages: StaticPageData[] = [
       {
         title: 'Contact',
         paragraphs: [
-          'If you have any questions or concerns about this disclaimer, please contact us at info@rnptechsolutions.com or call +91 9078148246.',
+          `If you have any questions or concerns about this disclaimer, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
         ],
       },
     ],
@@ -845,7 +863,7 @@ export const staticPages: StaticPageData[] = [
     heroSubtitle:
       'This cookie policy explains what cookies are, how we use them on our website, and the choices you have regarding cookies.',
     intro:
-      'Last Updated: June 2026. RNP Tech Solutions uses cookies and similar tracking technologies on our website to improve your browsing experience, understand how visitors interact with our site, and support service delivery. This cookie policy explains what cookies are, the types we use, and how you can manage your cookie preferences.',
+      'Last Updated: 16 December 2026. RNP Tech Solutions uses cookies and similar tracking technologies on our website to improve your browsing experience, understand how visitors interact with our site, and support service delivery. This cookie policy explains what cookies are, the types we use, and how you can manage your cookie preferences.',
     sections: [
       {
         title: 'What Are Cookies',
@@ -894,7 +912,7 @@ export const staticPages: StaticPageData[] = [
         title: 'Updates to This Cookie Policy',
         paragraphs: [
           'RNP Tech Solutions may update this cookie policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of our website after changes to this policy constitutes acceptance of the updated policy.',
-          'For questions about our use of cookies, please contact us at info@rnptechsolutions.com or call +91 9078148246.',
+          `For questions about our use of cookies, please contact us at ${siteConfig.email} or call ${siteConfig.phone}.`,
         ],
       },
     ],

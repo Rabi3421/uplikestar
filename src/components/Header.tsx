@@ -10,6 +10,7 @@ import Icon from '@/components/ui/AppIcon';
 const primaryLinks = [
   { label: 'About', href: '/about' },
   { label: 'Industries', href: '/industries' },
+  { label: 'Products', href: '/products/sanwaro' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'Contact', href: '/contact' },
 ];

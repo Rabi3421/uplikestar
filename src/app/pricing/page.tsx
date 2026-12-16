@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Icon from '@/components/ui/AppIcon';
+import SanwaroPlans from '@/app/components/SanwaroPlans';
 import { siteConfig, siteUrl } from '@/app/seo';
 
 export const metadata: Metadata = {
@@ -236,6 +237,27 @@ export default function PricingPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Sanwaro */}
+      <section id="sanwaro" className="px-6 md:px-12 pb-24 md:pb-32 bg-background">
+        <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-8 h-px bg-gradient-to-r from-primary to-accent" />
+            <span className="text-muted-foreground text-xs font-700 uppercase tracking-widest">Our Product</span>
+          </div>
+          <h2 className="text-4xl md:text-5xl font-800 tracking-tight leading-tight text-foreground mb-10">
+            Sanwaro (salon software)
+          </h2>
+          <SanwaroPlans />
+          <a
+            href="/products/sanwaro"
+            className="btn-primary px-8 py-4 rounded-full text-base font-600 inline-flex items-center justify-center gap-2 mt-8"
+          >
+            <span>Learn more about Sanwaro</span>
+            <Icon name="ArrowRightIcon" size={18} className="text-white" />
+          </a>
         </div>
       </section>
 

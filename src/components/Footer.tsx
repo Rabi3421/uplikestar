@@ -3,6 +3,7 @@ import React from 'react';
 import { siteConfig } from '@/app/seo';
 import AppIcon from '@/components/ui/AppIcon';
 import AppLogo from '@/components/ui/AppLogo';
+import CurrentYear from '@/components/ui/CurrentYear';
 
 const serviceLinks = [
   { label: 'Business Website Setup', href: '/services/website-development' },
@@ -16,6 +17,7 @@ const serviceLinks = [
 const companyLinks = [
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
+  { label: 'Products', href: '/products/sanwaro' },
   { label: 'Industries', href: '/industries' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'FAQ', href: '/faq' },
@@ -189,7 +191,7 @@ export default function Footer() {
                 <div>
                   <p className="text-foreground text-sm font-700 mb-1">Office</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    A-142, Sector 63, Noida,<br />Uttar Pradesh 201301, India
+                    {siteConfig.formattedAddress}
                   </p>
                 </div>
               </address>
@@ -199,7 +201,7 @@ export default function Footer() {
 
         <div className="border-t border-border mt-8 pt-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
           <p className="text-muted-foreground text-sm leading-relaxed">
-            &copy; 2026 RNP Tech Solutions. All rights reserved.
+            &copy; <CurrentYear /> RNP Tech Solutions. All rights reserved.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">

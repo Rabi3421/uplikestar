@@ -32,6 +32,17 @@ const nextConfig = {
         destination: '/services/role-based-dashboards',
         permanent: true,
       },
+      // Testimonials and portfolio pages removed; temporary so the URLs can be reused later
+      {
+        source: '/portfolio',
+        destination: '/',
+        permanent: false,
+      },
+      {
+        source: '/testimonials',
+        destination: '/',
+        permanent: false,
+      },
     ];
   },
   webpack(
