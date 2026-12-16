@@ -57,7 +57,7 @@ const completeFeatures = [
 const pricingNotes = [
   'Free demo available for all businesses.',
   '1-month free trial may be available for selected businesses.',
-  'Pricing may vary based on business category, selected features, custom requirements, and support needs.',
+  'Custom features beyond the standard plans are quoted and agreed separately.',
   'Prices shown are the final amount payable.',
   'For service clients, third-party costs such as domain, hosting, paid ads, SMS or the WhatsApp API may be billed separately by agreement.',
 ];
