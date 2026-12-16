@@ -142,7 +142,7 @@ export default function PricingPage() {
 
               <a
                 href="/contact"
-                className="btn-outline w-full py-4 rounded-xl text-base font-600 inline-flex items-center justify-center gap-2"
+                className="border border-primary text-primary hover:bg-primary hover:text-white transition-colors w-full py-4 rounded-xl text-base font-600 inline-flex items-center justify-center gap-2"
               >
                 <span>Start with Essential Plan</span>
                 <Icon name="ArrowRightIcon" size={18} />
