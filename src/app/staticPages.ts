@@ -651,7 +651,7 @@ export const staticPages: StaticPageData[] = [
     title: 'Refund and Cancellation Policy',
     metaTitle: 'Refund and Cancellation Policy | RNP Tech Solutions',
     metaDescription:
-      'Read the RNP Tech Solutions refund and cancellation policy covering subscription refunds, setup charges, third-party fees, and how to cancel your service.',
+      'Read the RNP Tech Solutions refund and cancellation policy covering subscription refunds, customization charges, third-party fees, and how to cancel your service.',
     eyebrow: 'Refund and Cancellation Policy',
     heroTitle: 'Refund and Cancellation Policy for RNP Tech Solutions Services',
     heroSubtitle:
@@ -660,9 +660,9 @@ export const staticPages: StaticPageData[] = [
       'Last Updated: 16 December 2026. RNP Tech Solutions is committed to delivering value through our website and business management system services. This refund and cancellation policy outlines the conditions under which refunds may or may not be applicable, how to cancel your subscription, and important notes regarding third-party service charges.',
     sections: [
       {
-        title: 'Setup and Customization Charges',
+        title: 'Customization Charges',
         paragraphs: [
-          'Any one-time setup fees, onboarding charges, or customization fees agreed upon at the time of service activation are generally non-refundable once work has commenced. This includes website configuration, dashboard setup, custom feature development, and content integration services.',
+          'Any customization fees agreed upon for custom feature development are generally non-refundable once work has commenced.',
           'If work has not yet begun, please contact us immediately to discuss your situation. We will handle such cases on a case-by-case basis.',
         ],
       },

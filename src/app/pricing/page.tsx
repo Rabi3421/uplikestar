@@ -284,10 +284,6 @@ export default function PricingPage() {
                 a: 'The monthly fee includes your professional website, business management dashboard, enquiry system, WhatsApp integration, dashboard access based on your plan, and monthly support and maintenance.',
               },
               {
-                q: 'Are there any setup or joining fees?',
-                a: 'Setup and onboarding fees may apply depending on your business requirements and the plan you choose. This will be clearly communicated before any work begins.',
-              },
-              {
                 q: 'Can I cancel my subscription?',
                 a: 'Yes. You can cancel your subscription by informing us in writing before the next billing cycle. Please refer to our Refund and Cancellation Policy for full details.',
               },

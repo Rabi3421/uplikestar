@@ -70,7 +70,7 @@ export const faqItems = [
   {
     question: 'How much does a business website cost in India?',
     answer:
-      'RNP Tech Solutions offers two affordable monthly plans for local businesses. The Essential Digital Plan starts at ₹3,000 per month and includes a professional website, enquiry system, WhatsApp integration, and basic dashboard. The Complete Business Management Plan is ₹4,000 per month and adds advanced role-based dashboards, staff and customer management, and priority support. Setup and onboarding fees may apply separately.',
+      'RNP Tech Solutions offers two affordable monthly plans for local businesses. The Essential Digital Plan starts at ₹3,000 per month and includes a professional website, enquiry system, WhatsApp integration, and basic dashboard. The Complete Business Management Plan is ₹4,000 per month and adds advanced role-based dashboards, staff and customer management, and priority support.',
   },
   {
     question: 'Can I manage customer enquiries from the dashboard?',
